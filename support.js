@@ -150,6 +150,11 @@ export const photos = [
         description: "Lanterne de noël en bois, différente couleur ou en bois pour décorer les fêtes."
     },
     {
+        image: "ressources/gallerie/lanterne2.jpg",
+        title: "Lanterne en bois 6 faces",
+        description: "Lanterne de noël en bois, différente couleur ou en bois pour décorer les fêtes."
+    },
+    {
         image: "ressources/gallerie/cubeM.jpg",
         title: "Cube de metatron",
         description: "Cube de metatron, est une figure de géométrie sacrée composée de 13 cercles reliés par 78 lignes, dérivée du “Fruit de Vie”."
@@ -158,6 +163,46 @@ export const photos = [
         image: "ressources/gallerie/bebe.jpg",
         title: "Panneau décoration naissance",
         description: "Panneau de décoration pour chambre de bébé."
+    },
+    {
+        image: "ressources/gallerie/girafe.jpg",
+        title: "Panneau décoration naissance girafe",
+        description: "Panneau de décoration pour chambre de bébé."
+    },
+    {
+        image: "ressources/gallerie/hibou2.jpg",
+        title: "Panneau décoration hibou",
+        description: "Panneau de décoration en forme d'hibou."
+    },
+    {
+        image: "ressources/gallerie/maisonCle.jpg",
+        title: "Panneau maison support de clés",
+        description: "Support de clés en forme de maison pour toutes la famille."
+    },
+    {
+        image: "ressources/gallerie/painEpice.jpg",
+        title: "Petit bonhomme en pain d'épice",
+        description: "Petit bonhomme en pain d'épice, idéal pour décorer votre intérieur ou offrir en cadeau."
+    },
+    {
+        image: "ressources/gallerie/arbredevieSocle.jpg",
+        title: "Arbre de vie sur socle",
+        description: " Arbre de vie sur socle personnalisable."
+    },
+    {
+        image: "ressources/gallerie/chatCoeur.jpg",
+        title: "Boucle d'oreille chat ",
+        description: " Boucle d'oreille chat en forme de coeur, élégante et originale, gravée avec soin pour un rendu unique."
+    },
+    {
+        image: "ressources/gallerie/vin.jpg",
+        title: "verre à vin",
+        description: " verre à vin en bois, personalisable ."
+    },
+    {
+        image: "ressources/gallerie/supportCannette.png",
+        title: "support canette",
+        description: " support canette en bois, personalisable , idéal pour décorer votre bureau ou offrir en cadeau."
     },
 ];
 
